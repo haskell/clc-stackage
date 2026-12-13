@@ -361,6 +361,7 @@
       "stack-templatizer",
       "streamly-examples", // exe
       "stringprep",
+      "sum-pyramid", // exe
       "SVGFonts",
       "swizzle",
       "swizzle-lens",
