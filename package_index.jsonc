@@ -392,6 +392,7 @@
       "Win32",
       "Win32-notify",
       "windns",
+      "wuerfelschlange", // exe
       "X11",
       "X11-xft",
       "x11-xim",
