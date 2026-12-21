@@ -4,7 +4,7 @@
 [2020-05-31 12:00:00][Info]    Stackage ghc: <version>
 [2020-05-31 12:00:00][Info]    Filtered to <num> packages (osx).
 [2020-05-31 12:00:00][Info]    Starting build(s)
-[2020-05-31 12:00:00][Success] 1: cborg-<vers>, clock-<vers>, extra-<vers>, ...
+[2020-05-31 12:00:00][Success] 1: cborg-<vers>, clock-<vers>, extra-<vers>, o...
 
 
 - Successes: 5 (100%)
