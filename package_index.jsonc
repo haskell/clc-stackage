@@ -148,6 +148,7 @@
       "gi-soup3",
       "gi-vte",
       "gi-webkit2",
+      "gi-wireplumber",
       "gi-xlib",
       "git-annex",
       "git-mediate",
